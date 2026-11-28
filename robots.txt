@@ -1,0 +1,14 @@
+User-Agent: *
+Allow: /
+Disallow: /erp/
+Disallow: /platform/
+Disallow: /api/
+Disallow: /pay/
+Disallow: /login
+Disallow: /invite/
+Disallow: /reset
+Disallow: /mfa
+Disallow: /verify/
+
+Host: skular.cd
+Sitemap: https://skular.cd/sitemap.xml
